@@ -134,8 +134,8 @@
         <ol class="bc-summary">
           <li><strong>The need.</strong> Report writing takes inspector time away from inspection and delays findings reaching the education establishments reviewed.</li>
           <li><strong>The change.</strong> EDUINSPECT360 drafts each report from the evidence inspectors capture, and inspectors review, edit and approve every section.</li>
-          <li><strong>The days.</strong> At <span data-bc="insp">1,000</span> inspections a year, the planning range is <span data-bc="daysC">900</span> to <span data-bc="daysE">1,567</span> inspector days a year freed for inspection.</li>
-          <li><strong>The speed.</strong> Reports reach education establishments <span data-bc="soonC">7.2</span> to <span data-bc="soonE">10.8</span> working days sooner, from a planning baseline of <span data-bc="pub">38</span> working days from visit to published report.<sup>1</sup></li>
+          <li><strong>The days.</strong> At <span data-bc="insp">1,000</span> inspections a year, the Days Back calculator estimates <span data-bc="daysC">900</span> to <span data-bc="daysE">1,567</span> inspector days a year freed for inspection. This is an estimate from planning assumptions, not a measured result.</li>
+          <li><strong>The speed.</strong> On the same planning assumptions the calculator estimates <span data-bc="soonC">7.2</span> to <span data-bc="soonE">10.8</span> working days sooner to published results, from a planning baseline of <span data-bc="pub">38</span> working days from visit to published report.<sup>1</sup> Actual savings depend on factors outside our control.</li>
           <li><strong>The control.</strong> Judgements stay with inspectors, every AI action is logged, and the next step is a 45-minute briefing and a pilot scoped to your framework.</li>
         </ol>
       </div>
@@ -146,49 +146,49 @@
       <div class="card card-blue-left bc-web-only"><p><span id="bc-web-note"></span> Enter your costs from your quote. <a class="link-inline" href="roi.html" id="calc-link2">Calculate your figures</a> to set the benefit rows from your own inspection volumes.</p></div>
       <div class="card card-blue-left bc-print-only"><p><span id="bc-print-note"></span> Enter your costs from your quote. Calculate your figures at eduinspect360.com/roi.html.</p></div>
       <table class="table table-stack" id="cb-table">
-        <caption class="sr-only">Cost benefit table, conservative and expected cases</caption>
+        <caption class="sr-only">Cost benefit table, lower and higher estimates</caption>
         <thead>
-          <tr><th scope="col">Item</th><th scope="col">Conservative</th><th scope="col">Expected</th><th scope="col">Basis</th></tr>
+          <tr><th scope="col">Item</th><th scope="col">Lower estimate</th><th scope="col">Higher estimate</th><th scope="col">Basis</th></tr>
         </thead>
         <tbody>
           <tr class="grp"><th scope="colgroup" colspan="4">Benefits per year</th></tr>
           <tr><th scope="row">Inspector days freed for inspection</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" id="b-days-c" aria-label="Inspector days freed, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" id="b-days-e" aria-label="Inspector days freed, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" id="b-days-c" aria-label="Inspector days freed, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" id="b-days-e" aria-label="Inspector days freed, higher estimate"></td>
             <td class="basis">Writing and review time saved</td></tr>
           <tr><th scope="row">Extra inspections possible, same team</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" id="b-ins-c" aria-label="Extra inspections, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" id="b-ins-e" aria-label="Extra inspections, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" id="b-ins-c" aria-label="Extra inspections, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" id="b-ins-e" aria-label="Extra inspections, higher estimate"></td>
             <td class="basis">Days freed ÷ inspector days per inspection</td></tr>
           <tr><th scope="row">Working days sooner to published results</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" id="b-soon-c" aria-label="Working days sooner, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" id="b-soon-e" aria-label="Working days sooner, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" id="b-soon-c" aria-label="Working days sooner, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" id="b-soon-e" aria-label="Working days sooner, higher estimate"></td>
             <td class="basis">Drafting window compressed</td></tr>
           <tr><th scope="row">Value of inspector time freed</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" id="b-val-c" placeholder="Needs a day cost" aria-label="Value of time freed, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" id="b-val-e" placeholder="Needs a day cost" aria-label="Value of time freed, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" id="b-val-c" placeholder="Needs a day cost" aria-label="Value of time freed, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" id="b-val-e" placeholder="Needs a day cost" aria-label="Value of time freed, higher estimate"></td>
             <td class="basis">Days × your day cost</td></tr>
           <tr class="grp"><th scope="colgroup" colspan="4">Costs in year 1</th></tr>
           <tr><th scope="row">Platform subscription</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" class="cost" id="c1-c" placeholder="0" aria-label="Platform subscription, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" class="cost" id="c1-e" placeholder="0" aria-label="Platform subscription, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" class="cost" id="c1-c" placeholder="0" aria-label="Platform subscription, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" class="cost" id="c1-e" placeholder="0" aria-label="Platform subscription, higher estimate"></td>
             <td class="basis">From your quote</td></tr>
           <tr><th scope="row">Implementation and configuration</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" class="cost" id="c2-c" placeholder="0" aria-label="Implementation, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" class="cost" id="c2-e" placeholder="0" aria-label="Implementation, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" class="cost" id="c2-c" placeholder="0" aria-label="Implementation, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" class="cost" id="c2-e" placeholder="0" aria-label="Implementation, higher estimate"></td>
             <td class="basis">From your quote</td></tr>
           <tr><th scope="row">Training and change support</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" class="cost" id="c3-c" placeholder="0" aria-label="Training, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" class="cost" id="c3-e" placeholder="0" aria-label="Training, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" class="cost" id="c3-c" placeholder="0" aria-label="Training, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" class="cost" id="c3-e" placeholder="0" aria-label="Training, higher estimate"></td>
             <td class="basis">From your quote</td></tr>
           <tr><th scope="row">Internal project time</th>
-            <td data-label="Conservative"><input type="text" inputmode="decimal" class="cost" id="c4-c" placeholder="0" aria-label="Internal project time, conservative"></td>
-            <td data-label="Expected"><input type="text" inputmode="decimal" class="cost" id="c4-e" placeholder="0" aria-label="Internal project time, expected"></td>
+            <td data-label="Lower estimate"><input type="text" inputmode="decimal" class="cost" id="c4-c" placeholder="0" aria-label="Internal project time, lower estimate"></td>
+            <td data-label="Higher estimate"><input type="text" inputmode="decimal" class="cost" id="c4-e" placeholder="0" aria-label="Internal project time, higher estimate"></td>
             <td class="basis">Your estimate</td></tr>
           <tr class="tot"><th scope="row">Total costs, year 1</th>
-            <td data-label="Conservative" id="t-cost-c">0</td><td data-label="Expected" id="t-cost-e">0</td><td class="basis">Sum of costs</td></tr>
+            <td data-label="Lower estimate" id="t-cost-c">0</td><td data-label="Higher estimate" id="t-cost-e">0</td><td class="basis">Sum of costs</td></tr>
           <tr class="tot"><th scope="row">Net benefit, year 1</th>
-            <td data-label="Conservative" id="t-net-c">0</td><td data-label="Expected" id="t-net-e">0</td><td class="basis">Value of time freed less total costs</td></tr>
+            <td data-label="Lower estimate" id="t-net-c">0</td><td data-label="Higher estimate" id="t-net-e">0</td><td class="basis">Value of time freed less total costs</td></tr>
         </tbody>
       </table>
       <p class="bc-note">Only direct inspector report writing and quality assurance time is counted. Travel, overheads, school side time and the value of earlier publication are not included. The value is inspector time freed for inspection work, not a staffing reduction.</p>
@@ -204,7 +204,7 @@
         <h3>Strategic need</h3>
         <p>[Organisation] completes <span data-bc="insp">1,000</span> inspections a year. Each ends with a written report, and that writing time is inspector time not spent inspecting. [Organisation]'s own target is [X] working days from the end of an inspection. Published targets elsewhere run from 30 to 50 working days (Northern Ireland 30, England 38, Wales 45, Scotland 10 working weeks),<sup>1</sup> and research published by the FDA in January 2026 reports that 98% of HM Inspectors work beyond their contracted hours.<sup>2</sup> [Organisation] needs to put more inspector time into inspection and get findings to education establishments sooner, without weakening professional judgement.</p>
         <h3>Value for money</h3>
-        <p>On planning assumptions that [Organisation] can replace with its own timesheet data, the platform frees <span data-bc="daysC">900</span> to <span data-bc="daysE">1,567</span> inspector days a year for inspection. That is <span data-bc="insC">142</span> to <span data-bc="insE">247</span> extra inspections with the same team, or the same number of inspections with deeper inspection time, results published sooner, or a lower cost per inspection.<span data-bc-money> The time is valued at <span data-bc="valC"></span> to <span data-bc="valE"></span> a year at a day cost of <span data-bc="rate"></span>.</span> Only direct report writing and quality assurance time is counted. As one published reference, England pays a contracted team inspector £335 a day and a quality assurance day £392.<sup>3</sup> Use your own day cost. Costs are set out in the table above.</p>
+        <p>On planning assumptions that [Organisation] can replace with its own timesheet data, the Days Back calculator estimates the platform could free <span data-bc="daysC">900</span> to <span data-bc="daysE">1,567</span> inspector days a year for inspection. That is an estimated <span data-bc="insC">142</span> to <span data-bc="insE">247</span> extra inspections with the same team, or the same number of inspections with deeper inspection time, results published sooner, or a lower cost per inspection. These are estimates, not measured results, and actual savings depend on factors outside our control.<span data-bc-money> The time is valued at <span data-bc="valC"></span> to <span data-bc="valE"></span> a year at a day cost of <span data-bc="rate"></span>.</span> Only direct report writing and quality assurance time is counted. As one published reference, England pays a contracted team inspector £335 a day and a quality assurance day £392.<sup>3</sup> Use your own day cost. Costs are set out in the table above.</p>
         <h3>Delivery</h3>
         <p>EDUINSPECT360 is configured to [Organisation]'s own inspection framework, grading scale and report structure, so a framework change is a configuration change and not a redevelopment project. Delivery starts with a 45-minute briefing against the framework, followed by a pilot scoped to a defined set of inspections, with benefits measured against [Organisation]'s own baseline.</p>
         <h3>Assurance</h3>
@@ -220,7 +220,7 @@
         <li>Ofsted, Payments for contracted Ofsted inspectors, GOV.UK, updated 26 June 2025: £335 a day for a team inspector and £392 a day for quality assurance, covering an average of 3 inspection outputs.</li>
         <li>Ofsted, Ofsted's use of AI, GOV.UK, updated 21 October 2025: meaningful human control of AI processes and appropriate human oversight.</li>
       </ol>
-      <p class="bc-note">Saving shares are EDUINSPECT360 planning assumptions: conservative 40% of writing time, 30% of review time and 40% of the drafting window, expected 70%, 50% and 60%, reflecting drafting moving from days to hours. Both cases can be replaced with your own pilot data. The full method is at eduinspect360.com/roi.html.</p>
+      <p class="bc-note">Saving shares are EDUINSPECT360 planning assumptions chosen for illustration, not measured results or promises: lower estimate 40% of writing time, 30% of review time and 40% of the drafting window, higher estimate 70%, 50% and 60%. Actual savings depend on factors outside our control. Both estimates can be replaced with your own pilot data. The full method is at eduinspect360.com/roi.html.</p>
     </section>
 
   </div>
