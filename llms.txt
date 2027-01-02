@@ -28,6 +28,7 @@ EDUINSPECT360 Limited is a UK-registered company (Company No. 15126870) based in
 - [Capability statement](https://www.eduinspect360.com/capability-statement.html): company and capability summary
 - [What an inspection platform must get right](https://www.eduinspect360.com/inspection-readiness.html): a short note for inspectorates
 - [The inspection publication gap](https://www.eduinspect360.com/publication-gap.html): published report timeliness targets from 8 inspectorates, with sources
+- [Lowering the cost of inspection without lowering quality](https://www.eduinspect360.com/cost-of-inspection.html): where inspection cost builds up and what changes at each stage
 - [Days Back for Inspection calculator](https://www.eduinspect360.com/roi.html): estimate inspector days freed by AI-assisted report drafting
 - [Business case in a page](https://www.eduinspect360.com/business-case.html): a 2 page business case template
 - [Interactive product tour](https://www.eduinspect360.com/system-demo.html): the inspection cycle end to end
