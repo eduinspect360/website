@@ -170,6 +170,7 @@ if (footerContainer) {
           <a href="about.html" style="color: var(--blue-mid);">About us</a>
           <a href="resources.html" style="color: var(--blue-mid);">Resources</a>
           <a href="roi.html" style="color: var(--blue-mid);">Days Back for Inspection</a>
+          <a href="cost-of-inspection.html" style="color: var(--blue-mid);">Lowering the cost of inspection</a>
           <a href="business-case.html" style="color: var(--blue-mid);">Business case in a page</a>
           <a href="contact.html" style="color: var(--blue-mid);">Contact us</a>
         </div>
@@ -186,7 +187,7 @@ if (footerContainer) {
       </div>
 
       <div class="footer-bottom">
-        <p style="color: var(--blue-mid);">© 2026 EDUINSPECT360 Limited &nbsp;·&nbsp; enquiries@eduinspect360.com &nbsp;·&nbsp; 2 Wheeleys Road, Birmingham B15 2LD</p>
+        <p style="color: var(--blue-mid);">© 2027 EDUINSPECT360 Limited &nbsp;·&nbsp; enquiries@eduinspect360.com &nbsp;·&nbsp; 2 Wheeleys Road, Birmingham B15 2LD</p>
         <div class="footer-reg"><span style="color: var(--blue-mid);">UK Company No. 15126870</span></div>
       </div>
     </div>
